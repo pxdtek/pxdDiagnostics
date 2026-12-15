@@ -72,6 +72,7 @@ public partial class MainWindow : Window
         ToolButton(Ctl<Button>("DismCheckButton"), "CheckHealth", RepairTool.DismCheck);
         ToolButton(Ctl<Button>("DismRestoreButton"), "RestoreHealth", RepairTool.DismRestore);
 
+        Ctl<Button>("FeedbackButton").Click += (_, _) => Feedback.Show(this);
         Ctl<Button>("NoticeClose").Click += (_, _) => Ctl<Border>("Notice").IsVisible = false;
         Ctl<Button>("RefreshButton").Click += async (_, _) => await LoadSystemAsync();
         Ctl<Button>("CopyInfoButton").Click += async (_, _) => await CopyAsync(SystemInfo.ToText(_sections), "System information copied to the clipboard.");

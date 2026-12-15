@@ -8,7 +8,7 @@
   <Grid RowDefinitions="Auto,Auto,*" Margin="22,20,22,16">
 
     <!-- Header -->
-    <Grid ColumnDefinitions="Auto,*,Auto" Margin="0,0,0,10">
+    <Grid ColumnDefinitions="Auto,*,Auto,Auto" Margin="0,0,0,10">
       <Border Width="38" Height="38" CornerRadius="10" BoxShadow="0 0 18 0 #6600C8FF, 0 0 30 3 #3319F58C">
         <Border.Background>
           <LinearGradientBrush StartPoint="0%,0%" EndPoint="100%,100%">
@@ -27,7 +27,9 @@
         <TextBlock Text="pxd DIAGNOSTICS" FontSize="18" FontWeight="Bold" LetterSpacing="1.5" Classes="neon" />
         <TextBlock Text="System info and Windows repair in one place" Classes="muted" FontSize="11" />
       </StackPanel>
-      <Border x:Name="ElevationPill" Grid.Column="2" CornerRadius="999" Padding="11,5" VerticalAlignment="Center" BorderThickness="1">
+      <Button x:Name="FeedbackButton" Grid.Column="2" Classes="ghost" Content="Send feedback" VerticalAlignment="Center" Margin="0,0,10,0"
+              ToolTip.Tip="Report a problem, ask a question or suggest an idea. You get a ticket to follow." />
+      <Border x:Name="ElevationPill" Grid.Column="3" CornerRadius="999" Padding="11,5" VerticalAlignment="Center" BorderThickness="1">
         <StackPanel Orientation="Horizontal" Spacing="7">
           <Ellipse x:Name="ElevationDot" Width="8" Height="8" VerticalAlignment="Center" Classes="pulse" />
           <TextBlock x:Name="ElevationText" FontWeight="SemiBold" FontSize="12" />
