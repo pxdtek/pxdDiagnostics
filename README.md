@@ -16,6 +16,7 @@
 - **Shortcuts to Windows' own tools:** Reliability Monitor, Event Viewer, Device Manager and System Information.
 - **Opens as a normal user.** Only SFC and DISM need administrator rights. Their buttons say **Needs admin**; click one and pxd Diagnostics asks Windows for permission, reopens as administrator and starts that tool straight away. Say No to the prompt and nothing happens apart from a note explaining why.
 - **Never freezes.** Reading the hardware, running the tools and filtering the log all happen in the background.
+- **Send feedback** from the top of the window: report a problem, ask a question or suggest an idea without leaving the app. You get a ticket number and a page to follow it, plus an answer by email if you leave an address. Diagnostic info (app version, system, whether it runs as administrator, and its settings) is included only if you leave it ticked, and you can read it first.
 - **Remembers the window** (size, position, maximized), and starting it again brings the open window to the front instead of a second copy.
 - **Works with [pxd Toolkit](https://github.com/pxdtek/pxdToolkit):** same dark title bar as the other pxd apps, installed and kept up to date from there.
 

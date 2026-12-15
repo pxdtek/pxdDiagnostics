@@ -358,6 +358,8 @@ internal static class SelfTest
         window.Close();
         R.AppendLine();
         await Placement();
+        var feedback = Feedback.SelfTest(Dir!);
+        Check("Send feedback: window drawn, ticket sent to a stand-in desk", feedback.Ok, feedback.Detail);
         SingleInstanceCheck();
     }
 
